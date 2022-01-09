@@ -1,5 +1,3 @@
-### Project setup
-
 Make sure your `Cargo.toml` contains `staticlib` crate type and required build targets:
 ```toml
 [package]
